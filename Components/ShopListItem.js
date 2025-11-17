@@ -3,9 +3,7 @@ import { StyleSheet, Text, View } from "react-native";
 export default function ShopListItem( props ){
     return (
         <View style={styles.container}>
-            <Text style={styles.text}>
-                {props.title}
-            </Text>
+            
         </View>
     )
 }
